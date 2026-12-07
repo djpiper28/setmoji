@@ -3,7 +3,7 @@ module github.com/djpiper28/setmoji
 go 1.23.5
 
 require (
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/google/uuid v1.6.0
 	github.com/stretchr/testify v1.12.1
 )
